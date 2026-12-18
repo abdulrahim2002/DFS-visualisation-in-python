@@ -4,8 +4,8 @@ a depth first search visualizer in python using pygame
 
 BFS is a tree exploration algorithm used in artificial intelligence.
 
-USER INTERFACE IMPLEMENTS DRAG AND DROP FOR NODES
-i have made a visualisation using pygame madule.
+USER INTERFACE IMPLEMENTS DRAG AND DROP FOR NODES;
+made using pygame module.
 
 ## NOTE CHANGE PATHS BEFORE USE
 
